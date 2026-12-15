@@ -1,0 +1,6 @@
+{
+  "name": "Scotiabank | Access Control System",
+  "description": "Prototipo académico del Sistema Inteligente de Control de Accesos Bancarios (RBAC, auditoría, alertas y revisión periódica) para Scotiabank República Dominicana – Caso 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
